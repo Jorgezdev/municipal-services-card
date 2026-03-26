@@ -1,0 +1,107 @@
+.elementor-element-aa0b873 {
+    display: none !important;
+}
+
+  /* --- Tarjetas expandibles --- */
+  .muni-card {
+    --accent: #6b4df7;
+    background: #fff;
+    border: 5px solid rgba(0,0,0,.08);
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(17, 24, 39, .08);
+    padding: 20px;
+    margin-bottom: 14px;
+    cursor: pointer;
+    transition: transform .2s ease, box-shadow .2s ease;
+  }
+  .muni-card:hover { 
+    transform: translateY(-3px); 
+    box-shadow: 0 10px 24px rgba(17,24,39,.12); 
+  }
+
+  .muni-card__header {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+  }
+  .muni-card__title { 
+    font-size: 1.1rem; 
+    font-weight: 700; 
+    margin: 0; 
+    text-transform: none !important; /* 👈 desactiva mayus */
+  }
+
+  /* Ícono */
+  .muni-card__icon { 
+    font-size: 1.4rem; 
+    color: #6b4df7; 
+    transition: transform .3s ease; 
+  }
+  .muni-card.active .muni-card__icon { 
+    transform: rotate(90deg); 
+  }
+
+  /* Contenido oculto */
+  .muni-card__content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height .4s ease;
+    font-size: .95rem;
+    color: #4b5563;
+    margin-top: 10px;
+  }
+  .muni-card.active .muni-card__content { 
+    max-height: 1200px; 
+  }
+
+  /* --- Colores personalizados (forzados) tarjetas de servicios municipales--- */
+  .muni-card__title.titulo-educacion { color: #8b00a8 !important; }
+  .muni-card__title.titulo-agua { color: #1d4ed8 !important; }
+  .muni-card__title.titulo-pension { color: #059669 !important; }
+  .muni-card__title.titulo-pension-solidaria { color: #B05C4D !important; }
+  .muni-card__title.titulo-subsidio-unico-familiar { color: #FFA861 !important; }
+
+  .muni-card__title.titulo-biblioteca-municipal { color: #00a5ff !important; }
+
+  .muni-card__title.titulo-ofertas-de-empleo { color: #b40000 !important; }
+  .muni-card__title.titulo-capacitacion { color: #E38836 !important; }
+
+
+  .muni-card__title.titulo-talleres-programaticos-mujeres { color: #0B7365 !important; }
+  .muni-card__title.titulo-programa4a7 { color: #E38836 !important; }
+
+  .muni-card__title.titulo-mujer-jefas-de-hogar { color: #0A75F0 !important; }
+
+  .muni-card__title.titulo-talleres-adulto-mayor { color: #3aa52d !important; }
+  .muni-card__title.titulo-vacaciones-tercera-edad { color: #FFE261 !important; }
+
+  .muni-card__title.titulo-biblioteca-viajes-sernatur { color: #D2FF61 !important; }
+
+  .muni-card__title.titulo-obtener-licencia-de-conducir { color: #C861FF !important; }
+  .muni-card__title.titulo-renovacion-licencia-de-conducir { color: #FF61F4 !important; }
+  .muni-card__title.titulo-duplicado-de-licencia-de-conducir { color: #FF619B !important; }
+
+  .muni-card__title.titulo-secretaria-municipal { color: #FF616C !important; }
+
+  .muni-card__title.titulo-atencion-veterinaria { color: #8B61FF !important; }
+
+  .muni-card__title.titulo-oficina-de-partes-y-reclamos { color: #6176FF !important; }
+
+
+.hfe-before-footer-wrap {
+  display: none !important;
+}
+
+
+/* mini tarjetas de derechos de aseo */
+
+
+
+  .muni-card__title.titulo-punto1 { color: #FF619B !important; }
+
+  .muni-card__title.titulo-punto2 { color: #ca5add !important; }
+
+  .muni-card__title.titulo-punto3 { color: #3e75d6 !important; }
+
+  .muni-card__title.titulo-punto4 { color: #65bcf7 !important; }
+
